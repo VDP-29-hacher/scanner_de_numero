@@ -1,0 +1,8 @@
+{
+  "name": "PhoneLookup Pro",
+  "description": "An enterprise-grade, GDPR/CCPA compliant phone number analysis tool for KYC, fraud detection, and cybersecurity forensics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
